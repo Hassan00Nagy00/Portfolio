@@ -1,0 +1,103 @@
+Create a complete, production-ready personal developer portfolio for:
+
+Name: Hassan Nagy
+Role: Full Stack Developer (MEARN | NextJS | NestJS)
+Email: Han92525259@gmail.com
+Phone: 01033888247
+Location: Cairo, Egypt
+GitHub: https://github.com/Hassan00Nagy00
+LinkedIn: https://www.linkedin.com/in/hassan-nagy-805914a7
+Language: Arabic + English (i18n)
+
+GOAL
+Build a modern, dark-themed (with optional light mode) portfolio site that showcases Hassan's full-stack skills, projects (backend & frontend), and professional services. The site must be pixel-perfect, mobile-first (responsive), fast, accessible, and visually distinct with tasteful micro-animations.
+
+TECH STACK & STRUCTURE
+- Next.js (App Router) + TypeScript
+- Styling: Tailwind CSS (recommended) OR CSS Modules if Tailwind not available
+- Animations: Framer Motion for micro-interactions and section reveals
+- Charts: Recharts or Chart.js for visualizing campaign results (CPC/CPM/ROAS/CTR)
+- Data: projects/content loaded from local JSON/MDX files (one source of truth)
+- i18n: next-i18next (or Next.js built-in) with English & Arabic translations and RTL support
+- Accessibility: semantic HTML, proper contrasts, aria attributes
+- Deployment-ready: Vercel-compatible structure and simple deploy instructions
+- Folder structure: clear components, sections, lib (data), styles, public assets
+
+REQUIRED SECTIONS (exact content & behavior)
+1) HERO
+- Large headline: "Hassan Nagy — Full Stack Developer"
+- Role animated text: cycle "MEARN · Next.js · NestJS · API · Performance"
+- Short human bio (1–2 lines) referencing MEARN, clean code, API expertise
+- CTAs: [Hire Me] (mailto) and [Download CV] (PDF)
+- Social icons: GitHub, LinkedIn (open in new tab)
+- Subtle hero animation + developer illustration or code-pattern background
+
+2) ABOUT
+- Short professional summary (use CV facts: ITI internship, entrepreneurial experience)
+- Two columns: left = bio, right = quick facts (Location, Availability, Military status)
+- Soft skill badges (Teamwork, Client Handling, Time Management)
+
+3) SKILLS
+- Grouped lists with icons: Core Concepts, Backend & Frameworks, Frontend, Languages, Databases, Tools, Additional, Interpersonal
+- Each group shows 6–10 items; mobile collapsible groups
+
+4) PROJECTS / CASE STUDIES
+- Dynamic cards for Job Seekers, Raise Together, Proto-Medical, SimuWork
+- Each Case Study page includes:
+  • Overview (goal + role)
+  • Tech stack used
+  • Key bullets (2–4 highlights)
+  • Visual analytics block: sample chart showing CPC/CPM/ROAS/CTR (use placeholder data)
+  • Screenshots placeholders (mock dashboard images)
+  • "Live demo" or "Source" button (link to GitHub or blank)
+- Filter by type (Backend / Frontend / Landing / Ongoing)
+- Cards animated on scroll and hover
+
+5) SERVICES
+- Short list: Full-Stack Development, API & Integration, Landing Pages, Automation (n8n), AI Integrations
+- Each service: icon + 1-line benefit statement
+
+6) CONTACT
+- Accessible contact form (Name, Email, Message) with client-side validation
+- Mailto fallback and phone/WhatsApp link
+- Map or location snippet (static)
+
+7) EXTRA FEATURES
+- Dark/light toggle with persisted preference
+- Downloadable CV (PDF) and language toggle (EN/AR)
+- Testimonials section (optional array loaded from JSON)
+- Admin-friendly data: projects and case study content in `/data/projects.json` for easy edits
+- SEO meta tags + Open Graph images (placeholder)
+- Performance: images optimized, LCP considerations, preconnect, minimal JS where possible
+
+DESIGN / UX DETAILS
+- Dark professional palette with 2 accent gradients (teal & purple) — modern dev aesthetic
+- Use rounded cards, subtle glass or soft shadow, and large readable typography
+- Micro-interactions:
+  • Framer Motion entrance for sections (fade + y)
+  • Button hover (scale + shadow)
+  • Project card hover (lift + show actions)
+  • Small loading skeleton for projects
+- Use developer-themed visuals (terminal-like code blocks, stat cards, charts)
+- Mobile-first: single-column stack on small screens, sticky CTA footer on mobile
+
+CODE & DELIVERABLES
+- Full Next.js project (TSX files) ready to run with `npm install` + `npm run dev`
+- Tailwind config (if used) and PostCSS setup
+- Components: Header, Footer, Hero, About, Skills, Projects, ProjectDetail, Services, Contact, CTA
+- `/data` folder with `projects.json`, `testimonials.json`, `translations.json`
+- README with run/deploy instructions and where to edit content
+- Placeholder images and SVG icons in `/public`
+- Small note about how to replace sample analytics data with real campaign metrics
+
+OUTPUT FORMAT (what I want from v0.dev)
+- Provide the entire Next.js project tree and all files (TSX + CSS/Tailwind)
+- Include sample JSON data for projects and translations
+- Provide brief deployment steps for Vercel
+- Provide a concise README explaining where to edit content, change language texts, and swap images
+
+Tone/Copywriting
+- Use concise, professional, human copy — no marketing exaggeration.
+- Arabic copy must be natural, clear, and RTL-ready. English copy simple and developer-focused.
+
+Generate the full project now.
