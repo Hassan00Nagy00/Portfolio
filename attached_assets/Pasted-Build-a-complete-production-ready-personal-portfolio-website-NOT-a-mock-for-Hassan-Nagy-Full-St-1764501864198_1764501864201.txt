@@ -1,0 +1,93 @@
+Build a complete, production-ready personal portfolio website (NOT a mock) for:
+
+Hassan Nagy
+Full Stack Developer (MEARN | NextJS | NestJS)
+Email: Han92525259@gmail.com
+Phone: 01033888247
+Location: Cairo, Egypt
+GitHub: https://github.com/Hassan00Nagy00
+LinkedIn: https://www.linkedin.com/in/hassan-nagy-805914a7
+Languages: Arabic (RTL) + English (EN)
+
+GOAL
+Create a fully functional, deployable Next.js + TypeScript portfolio that showcases Hassan's full-stack skills and projects. The output must be a runnable Next.js project (install & run) with clear structure, deploy instructions, and sample data. The site should be modern, dark-themed with subtle gradients, mobile-first (responsive), and include tasteful micro-animations.
+
+TECH STACK REQUIREMENTS
+- Next.js (App Router) + TypeScript
+- Styling: Tailwind CSS (preferred) OR well-structured CSS Modules
+- Animations: Framer Motion for micro-interactions and section reveals
+- Charts: Chart.js or Recharts for visual analytics (sample data)
+- i18n: next-i18next or Next.js built-in with EN + AR and RTL support
+- Data: content loaded from JSON/MDX files under /data for easy editing
+- Accessibility: semantic HTML, aria attributes, keyboard focus
+- Deployment: Vercel-ready, provide `vercel.json` or clear README deploy steps
+
+REQUIRED FEATURES & SECTIONS (Fully implemented)
+1) HERO
+- Name + role with animated role tagline: "MEARN · Next.js · NestJS · APIs · Performance"
+- Short human bio (1–2 lines) from CV facts
+- CTA buttons: Hire Me (mailto) + Download CV (PDF)
+- Social icons (GitHub, LinkedIn)
+- Decorative developer illustration or abstract background (SVG)
+
+2) ABOUT
+- Short professional summary (ITI internship, entrepreneurial background)
+- Quick facts panel (Location, Military status, Availability)
+- Soft-skill badges
+
+3) SKILLS (interactive)
+- Grouped lists: Core Concepts, Backend & Frameworks, Frontend, Languages, Databases, Tools, Additional, Interpersonal
+- On mobile groups collapse/expand
+
+4) PROJECTS / CASE STUDIES (dynamic pages)
+- Cards for: Job Seekers, Raise Together, Proto-Medical, SimuWork
+- Each project has its own detail page with:
+  • Overview (goal + my role)
+  • Tech stack
+  • 2–4 highlights
+  • Visual analytics panel (sample CPC/CPM/ROAS/CTR charts from placeholder JSON)
+  • Screenshots placeholders
+  • Links: Source (GitHub) or Live demo (if available)
+- Filtering by type (Backend / Frontend / Landing / Ongoing)
+- Implement skeleton loading and graceful image loading
+
+5) SERVICES
+- List: Full Stack Development, API & Integration, Landing Pages, Automation (n8n), AI Integrations
+- Each service has 1-line benefit copy
+
+6) CONTACT
+- Functional contact form with client-side validation (Name, Email, Message)
+- Form submits to a serverless API route (Next.js API) that logs to console and returns success (mock send) — include instructions how to connect to real email service
+- Mailto & WhatsApp fallback links
+
+7) EXTRA
+- Dark / Light toggle with persisted preference
+- Downloadable CV (EN + AR PDFs)
+- Testimonials carousel (data-driven)
+- SEO: meta tags + Open Graph placeholders
+- Performance: optimized images, preconnect, minimal main-thread JS
+- README with where to edit content and how to deploy
+
+CODE & DELIVERABLES (must be actual files)
+- Full Next.js project tree with TSX components, Tailwind config (or CSS files)
+- /data/projects.json, /data/testimonials.json, /data/translations.json
+- Placeholder images in /public
+- Framer Motion implementations for section transitions and hover effects
+- Chart sample implementation using placeholder campaign metrics
+- API route for contact form (mock implementation)
+- README with:
+  • Install & run steps: `npm install` && `npm run dev`
+  • Build & deploy steps: `npm run build` && Vercel instructions
+  • How to edit projects and translations
+  • Notes for replacing placeholder analytics with real data
+- Ensure all JS/TS compiles without errors
+
+COPY & TONE
+- Use concise, human copy (no hype). English copy developer-focused; Arabic copy natural and RTL-ready.
+- Use CV facts directly (no exaggeration).
+
+OUTPUT FORMAT (what I expect from the generator)
+- A zip-style full project output or file listing with full contents of each file (TSX, CSS, JSON, README).
+- If the tool cannot output a full zip, provide all project files content in organized code blocks and a final README.
+
+Generate the full, deployable Next.js project now.
